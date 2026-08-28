@@ -2,7 +2,7 @@
 
 Repositório criado para organizar meus estudos e exercícios de **Lógica de Programação utilizando Portugol**.
 
-Os exercícios deste repositório fazem parte da minha prática de programação e têm como objetivo reforçar conceitos básicos como variáveis, operadores, estruturas condicionais, repetições e resolução de problemas.
+Os exercícios deste repositório fazem parte da minha prática de programação e têm como objetivo reforçar conceitos básicos como variáveis, operadores, estruturas condicionais e resolução de problemas.
 
 ## Conteúdos praticados
 
@@ -10,8 +10,10 @@ Os exercícios deste repositório fazem parte da minha prática de programação
 - Variáveis e tipos de dados
 - Operadores aritméticos
 - Operadores relacionais e lógicos
+- Operador de resto da divisão (`%`)
 - Estruturas condicionais (`se`, `senao se`, `senao`)
 - Cálculos de porcentagem
+- Escolha de operações matemáticas
 - Lógica de programação
 
 ## Exercícios
@@ -19,6 +21,8 @@ Os exercícios deste repositório fazem parte da minha prática de programação
 | Nº | Exercício | Conteúdo |
 |---|---|---|
 | 01 | [Reajuste Salarial](exercicios/01-reajuste-salarial.por) | Condicionais e cálculo de porcentagem |
+| 02 | [Par ou Ímpar](exercicios/02-par-impa.por) | Condicional e operador de resto da divisão (`%`) |
+| 03 | [Calculadora Simples](exercicios/03-calculadora-simples.por) | Condicionais, operadores aritméticos e escolha de operação |
 
 ## Estrutura do repositório
 
@@ -26,7 +30,9 @@ Os exercícios deste repositório fazem parte da minha prática de programação
 portugol/
 ├── README.md
 └── exercicios/
-    └── 01-reajuste-salarial.por
+    ├── 01-reajuste-salarial.por
+    ├── 02-par-impa.por
+    └── 03-calculadora-simples.por
 ```
 
 ## Ferramenta
